@@ -4,7 +4,7 @@ Esta página detalla las medidas de seguridad implementadas en el backend de nue
 
 ## Manejo del Token de Acceso a la API de Meta
 
-Como se mencionó en la [Introducción a la Ciberseguridad](https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/wiki/Ciberseguridad-%C2%B7-Introducci%C3%B3n), la protección del token de acceso a la API de Meta es una prioridad. Las siguientes medidas se han implementado para garantizar su seguridad:
+Como se mencionó en la [Introducción a la Ciberseguridad](Introducción-a-la-Ciberseguridad), la protección del token de acceso a la API de Meta es una prioridad. Las siguientes medidas se han implementado para garantizar su seguridad:
 
 * **Almacenamiento mediante Variables de Entorno:** El token de acceso se almacena como una variable de entorno en la configuración de Python Anywhere. Esto evita que el token esté hardcodeado en el código fuente y reduce el riesgo de exposición accidental en el repositorio o en los archivos del proyecto.
 * **Acceso Restringido:** El token solo es accedido por el módulo específico del backend responsable de realizar las llamadas a la API de Meta. Se limita su acceso a otras partes de la aplicación.

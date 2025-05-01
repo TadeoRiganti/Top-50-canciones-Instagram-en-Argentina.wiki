@@ -34,4 +34,3 @@ Si descubres alguna posible vulnerabilidad de seguridad en este proyecto, te agr
 * [Introducción a la Ciberseguridad](Introducción-a-la-Ciberseguridad)
 * [Seguridad del Backend](Seguridad-del-Backend)
 * [Seguridad del Frontend](Seguridad-del-Frontend)
-* [Seguridad de la Comunicación](Seguridad-de-la-Comunicación)

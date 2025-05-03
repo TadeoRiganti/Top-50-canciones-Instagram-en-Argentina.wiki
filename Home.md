@@ -3,6 +3,11 @@ Bienvenido a la wiki de Top-50-canciones-Instagram-en-Argentina!
 Índice:
 * **[Consumo de APIs]()**
    * [**Meta Graph API**]()
+       * [Informacion General](https://developers.facebook.com/docs/graph-api/overview?locale=es_ES)
+       * [**Desarrollar una APP**]()
+           * [Registrarse](https://developers.facebook.com/docs/development/register)
+           * [Crear una app](https://developers.facebook.com/docs/development/create-an-app)
+           * [Caso de uso: Servidor a Servidor](https://developers.facebook.com/docs/development/create-an-app/server-to-server-apps)
        * [**Music recommendations**](https://developers.facebook.com/docs/video-api/guides/music-recommendations/#music-popular-on-facebook)
        * [**Meta tags**](https://developers.facebook.com/docs/opengraph/music/)
 

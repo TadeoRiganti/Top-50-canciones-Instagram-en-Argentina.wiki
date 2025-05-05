@@ -1,13 +1,20 @@
 Para llamar a una API, primero es necesario desarrollar una aplicación, la cual permite a Meta identificar y autenticar las solicitudes a su API.
 
-# Desarrollar una App de Meta
+# Requisitos para usar la API de Meta
 
-Para desarrollar una aplicación es necesario realizar una serie de pasos:
-1. Registrarse como Desarrollador Meta
-1. Crear una aplicación
-1. bla
+1. [Registrarse como Desarrollador Meta]()
+1. [Crear una aplicación de Meta]()
+1. [Usar la herramienta No-Code `GRAPH API Explorer tool`]()
+1. [Seguir leyendo la documentación ]()
 
-## [1. Registrarse como Desarrollador Meta]()
+Para más detalles, mirar alguno de los siguientes videos:
+- [Playlist oficial de Meta](https://www.youtube.com/watch?v=4Q207Z-HkUo&list=PLb0IAmt7-GS07E5rzkP-q4CzRkoDfwuTp)
+- [Introducción rapida ⏱️2'](https://www.youtube.com/watch?feature=shared&v=fJRKLxvCJC8)
+- [Introducción con ejemplo de uso ⏱️15'](https://www.youtube.com/watch?v=_3orq6CEGaA&list=PLJY_V4DjUsO5cF33zw-an8cShYe6VJTbV&index=1)
+- [Guia completa para no desarrolladores ⏱️30'](https://www.youtube.com/watch?v=IFM3Otvb7So&t=830s)
+- [Tutorial para usar la API en Marketing ⏱️60'](https://www.youtube.com/watch?v=to4uTxSNo6Q&t=1065s)
+
+## 1. Registrarse como Desarrollador Meta
 
 1. **Empezar el proceso de registro** <br>
 Cuando tengas la sesión iniciada en tu cuenta de Facebook, accede a https://developers.facebook.com/async/registration.
@@ -22,4 +29,10 @@ Te enviaremos un código de confirmación al número de teléfono y la direcció
 Selecciona la ocupación que mejor describa a qué te dedicas.
 
 
-## [2. Crear una aplicación]()
+## 2. Crear una aplicación
+
+
+## 3. Crear una aplicación
+
+
+## 4. Crear una aplicación

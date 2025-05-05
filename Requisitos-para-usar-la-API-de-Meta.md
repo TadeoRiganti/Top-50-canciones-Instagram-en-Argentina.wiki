@@ -2,9 +2,9 @@ Para llamar a una API, primero es necesario desarrollar una aplicación, la cual
 
 # Requisitos para usar la API de Meta
 
-1. [Registrarse como Desarrollador Meta](https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/wiki/Requisitos-para-usar-la-API-de-Meta#1-registrarse-como-desarrollador-meta)
-1. [Crear una aplicación de Meta](https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/wiki/Requisitos-para-usar-la-API-de-Meta#2-crear-una-aplicaci%C3%B3n)
-1. [Usar la herramienta No-Code `GRAPH API Explorer tool`](https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/wiki/Requisitos-para-usar-la-API-de-Meta#3-usar-la-herramienta-no-code-graph-api-explorer-tool)
+1. [Registrarse como Desarrollador Meta](#1-registrarse-como-desarrollador-meta)
+1. [Crear una aplicación de Meta](#2-crear-una-aplicaci%C3%B3n)
+1. [Usar la herramienta No-Code `GRAPH API Explorer tool`](#3-usar-la-herramienta-no-code-graph-api-explorer-tool)
 1. [Seguir leyendo la documentación](#4-seguir-leyendo-la-documentaci%C3%B3n)
 
 Para más detalles, mirar alguno de los siguientes videos:

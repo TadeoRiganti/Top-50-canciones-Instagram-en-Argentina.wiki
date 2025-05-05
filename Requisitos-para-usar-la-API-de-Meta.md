@@ -15,7 +15,7 @@ Para más detalles, mirar alguno de los siguientes videos:
 - [Guia completa para no desarrolladores ⏱️30'](https://www.youtube.com/watch?v=IFM3Otvb7So&t=830s)
 - [Tutorial para usar la API en Marketing ⏱️60'](https://www.youtube.com/watch?v=to4uTxSNo6Q&t=1065s)
 
-
+<br>
 
 ## 1. Registrarse como Desarrollador Meta
 
@@ -31,11 +31,16 @@ Te enviaremos un código de confirmación al número de teléfono y la direcció
 4. **Seleccionar la ocupación** <br>
 Selecciona la ocupación que mejor describa a qué te dedicas.
 
+<br>
 
 ## 2. Crear una aplicación
 
+<br>
 
 ## 3. Usar la herramienta No-Code `GRAPH API Explorer tool`
 
+<br>
 
 ## 4. Seguir leyendo la documentación
+
+<br>

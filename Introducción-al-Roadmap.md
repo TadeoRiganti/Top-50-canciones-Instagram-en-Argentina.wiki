@@ -24,7 +24,7 @@ Crear una página web que muestre un ranking diario de canciones, proporcionando
 
 ### Sprint 1: Mostrar Ranking Inicial con la API de Meta
 
-<div align="center"><img width="720px" src="static/img/T50-prev-chromeless-home_ranking-sprint_1.png"></div>
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/main/static/img/T50-prev-chromeless-home_ranking-sprint_1.png"></div>
 
 *Objetivo:* Implementar la funcionalidad básica para mostrar una tabla con el ranking diario de canciones, obteniendo los datos de la API de Meta. La tabla incluirá la posición, el nombre de la canción y el nombre del autor.
 
@@ -58,7 +58,7 @@ Crear una página web que muestre un ranking diario de canciones, proporcionando
 
 ### Sprint 2: Obtener Enlace de Spotify
 
-<div align="center"><img width="720px" src="static/img/T50-prev-chromeless-home_ranking-sprint_2.png"></div>
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/main/static/img/T50-prev-chromeless-home_ranking-sprint_2.png"></div>
 
 *Objetivo:* Enriquecer la tabla permitiendo a los usuarios acceder a la canción en Spotify. Esto se logrará utilizando la API de Spotify para buscar el ID de la canción y construir el enlace.
 
@@ -88,7 +88,7 @@ Crear una página web que muestre un ranking diario de canciones, proporcionando
 
 ### Sprint 3: Previsualización de Audio de Spotify
 
-<div align="center"><img width="720px" src="static/img/T50-prev-chromeless-home_ranking-sprint_3.png"></div>
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/main/static/img/T50-prev-chromeless-home_ranking-sprint_3.png"></div>
 
 *Objetivo:* Permitir a los usuarios escuchar una previsualización de la canción al interactuar con una fila de la tabla, utilizando nuevamente la API de Spotify.
 

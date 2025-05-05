@@ -7,7 +7,7 @@ Bienvenido a la wiki de Top-50-canciones-Instagram-en-Argentina!
 
 * [**Consumo de APIs**]()
    * [**Meta Graph API**]()
-       * [**¿Como usar Graph API?**](https://youtu.be/fJRKLxvCJC8?feature=shared)
+       * [**Requisitos para usar la API de Meta**](https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/wiki/Requisitos-para-usar-la-API-de-Meta)
        * [Informacion General](https://developers.facebook.com/docs/graph-api/overview?locale=es_ES)
        * [**Desarrollar una APP**]()
            * [Registrarse](https://developers.facebook.com/docs/development/register)

@@ -33,7 +33,7 @@ Selecciona la ocupación que mejor describa a qué te dedicas.
 
 <br>
 
-## 2. Crear una aplicación
+## 2. [Crear una aplicación](https://developers.facebook.com/docs/development/create-an-app)
 
 ### Antes de empezar
 

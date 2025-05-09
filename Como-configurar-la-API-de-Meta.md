@@ -74,9 +74,34 @@ Asi que vamos a ir al final de la lista y elegiremos la opción `Otro`. Más ade
 
 AGREGAR IMAGEN
 
-#### [Elegir tipo de aplicación](https://developers.facebook.com/docs/development/create-an-app/app-dashboard/app-types)
+### 3. [Elegir tipo de aplicación](https://developers.facebook.com/docs/development/create-an-app/app-dashboard/app-types)
 - Negocio
 - Personal
+
+Dependiendo del tipo de aplicación, los niveles de acceso y prestaciones que se van a ofrecer. 
+Una vez elegido un tipo, no se puede cambiar, por lo que sera necesario crear otra app con el tipo correcto.
+
+En la documentación no aclaran las diferencias, asi que me toca experimentar.
+La tipologia `Negocio` pareciera tener más sentido en nuestro contexto.
+
+AGREGAR IMAGEN
+
+En la siguiente pantalla, podremos revisar los datos ingresados hasta ahora, e incluso asociar la app con un portfolio como se ve en la siguiente imagen.
+Para esta guia no seleccionaremos ninguno.
+
+AGREGAR IMAGEN
+
+Finalmente nos pedira nuestra contraseña de usuario, para validar que seamos nosotros.
+
+### Agregar productos
+
+#### Seleccionar productos
+
+Agregar info sobre que es un producto
+
+En este proyecto nos interesa la [API de Instagram](https://developers.facebook.com/products/instagram/apis/). Nos dirigimos al producto y seleccionamos el boton `Configurar`.
+
+AGREGAR IMAGEN
 
 <br>
 

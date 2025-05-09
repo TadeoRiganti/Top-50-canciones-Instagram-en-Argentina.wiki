@@ -35,6 +35,35 @@ Selecciona la ocupación que mejor describa a qué te dedicas.
 
 ## 2. Crear una aplicación
 
+### Antes de empezar
+
+#### Requisitos:
+
+Los siguientes requisitos son solo necesarios en el caso de que querramos lanzar publicamente la aplicación.
+Si la vamos a usar de manera privada o como test, esto no es necesario completar (son elementos que luego se utilizaran para generar el menu para aceptar los permisos que necesita la app):
+
+- Una imagen de icono única para tu app (512 x 512 px o 1024 x 1024 px).
+- Una URL de la [Política de privacidad](https://en.wikipedia.org/wiki/Privacy_policy) de tu app.
+- Una URL de las instrucciones o una devolución de llamada que permita al usuario eliminar sus datos de tu app.
+
+#### Limitaciones
+
+Se te permite tener un rol de desarrollador o administrador en un máximo de 15 apps que no estén vinculadas a una cuenta de empresa de Meta Verified.
+
+### Casos de uso
+
+Durante el proceso de creación de la app, deberás seleccionar al menos un caso de uso. El caso de uso es la primera forma en que tu app interactuará con Meta y determina qué API, funciones, permisos y productos estarán disponibles en tu app. Si necesitas un caso de uso que no se incluye en la lista, selecciona el tipo de app y agrega los permisos, funciones y productos necesarios.
+
+En nuestro caso utilizaremos el caso `servidor a servidor`.
+
+#### Caso de uso: [Apps de servidor a servidor](https://developers.facebook.com/docs/development/create-an-app/server-to-server-apps)
+
+Server-to-Server apps are apps that do not have a user interface. These apps are generally pulling backend data, such as products for a catalog.
+
+If your app has no user interface because it exchanges data directly with our APIs, refer to this guide when configuring your app's [basic settings](https://developers.facebook.com/docs/development/create-an-app/app-dashboard/basic-settings), and when completing [App Review](https://developers.facebook.com/docs/app-review).
+
+
+
 <br>
 
 ## 3. Usar la herramienta No-Code `GRAPH API Explorer tool`
@@ -44,3 +73,5 @@ Selecciona la ocupación que mejor describa a qué te dedicas.
 ## 4. Seguir leyendo la documentación
 
 <br>
+
+

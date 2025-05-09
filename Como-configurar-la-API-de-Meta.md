@@ -52,7 +52,44 @@ Se te permite tener un rol de desarrollador o administrador en un máximo de 15 
 
 ### 1. Crear una app
 
-<div align="center"><img width="720px" src="[static/img/](https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/main/static/img/t50-wiki-crear_app-#1.webp"></div>
+#### Paso 1
+
+Completar info...
+
+<br>
+
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-1.png"></div>
+
+<br>
+
+En el momento que se creo esta guia, aparece una ventana modal que explica una nueva forma de crear una app.
+Por el momento lo ignoramos.
+
+<br>
+
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-2.png"></div>
+
+<br>
+
+#### Paso 2
+
+Completar info...
+
+<br>
+
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-4.png"></div>
+
+<br>
+
+Completamos los datos de nuestra app. Esto se puede cambiar más adelante.
+Lo que si, mucho cuidado de no utilizar marcas registradas, como se puede ver en la siguiente imagen:
+
+<br>
+
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-5.png"></div>
+
+<br>
+
 
 ### 2. Elegir el Caso de uso
 

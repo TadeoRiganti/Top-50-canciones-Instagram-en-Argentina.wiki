@@ -123,6 +123,8 @@ Llegaremos a la siguiente sección. Como podemos ver en la siguiente imagen, nos
 - Negocio (Business)
 - Consumidor (Client)
 
+<br>
+
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-10.png"></div>
 
 <br>
@@ -134,14 +136,27 @@ Una vez elegido un tipo, no se puede cambiar, por lo que sera necesario crear ot
 En la documentación no aclaran las diferencias, asi que me toca experimentar.
 La tipologia `Negocio` pareciera tener más sentido en nuestro contexto.
 
-AGREGAR IMAGEN
+<br>
 
-En la siguiente pantalla, podremos revisar los datos ingresados hasta ahora, e incluso asociar la app con un portfolio como se ve en la siguiente imagen.
-Para esta guia no seleccionaremos ninguno.
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-11.png"></div>
 
-AGREGAR IMAGEN
+<br>
+
+En la siguiente pantalla `Detalles`, podremos revisar y cambiar los datos ingresados hasta ahora e incluso asociar la app con un portfolio comercial.
+
+<br>
+
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-12.png"></div>
+
+<br>
 
 Finalmente nos pedira nuestra contraseña de usuario, para validar que seamos nosotros.
+
+<br>
+
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-14.png"></div>
+
+<br>
 
 ### Agregar productos
 
@@ -151,9 +166,12 @@ Agregar info sobre que es un producto
 
 En este proyecto nos interesa la [API de Instagram](https://developers.facebook.com/products/instagram/apis/). Nos dirigimos al producto y seleccionamos el boton `Configurar`.
 
-AGREGAR IMAGEN
+<br>
+
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-15.png"></div>
 
 <br>
+
 
 ## 3. Usar la herramienta No-Code `GRAPH API Explorer tool`
 

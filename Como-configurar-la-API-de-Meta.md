@@ -50,19 +50,33 @@ Si la vamos a usar de manera privada o como test, esto no es necesario completar
 
 Se te permite tener un rol de desarrollador o administrador en un máximo de 15 apps que no estén vinculadas a una cuenta de empresa de Meta Verified.
 
-### Casos de uso
+### 1. Crear una app
+
+1. Agregar titulo <br> AGREGAR IMAGEN
+1. Agregar titulo <br> AGREGAR IMAGEN
+1. Agregar titulo <br> AGREGAR IMAGEN
+1. Agregar titulo <br> AGREGAR IMAGEN
+1. Agregar titulo <br> AGREGAR IMAGEN
+
+### 2. Elegir el Caso de uso
 
 Durante el proceso de creación de la app, deberás seleccionar al menos un caso de uso. El caso de uso es la primera forma en que tu app interactuará con Meta y determina qué API, funciones, permisos y productos estarán disponibles en tu app. Si necesitas un caso de uso que no se incluye en la lista, selecciona el tipo de app y agrega los permisos, funciones y productos necesarios.
 
-En nuestro caso utilizaremos el caso `servidor a servidor`.
-
-#### Caso de uso: [Apps de servidor a servidor](https://developers.facebook.com/docs/development/create-an-app/server-to-server-apps)
-
+En nuestro caso utilizaremos el caso [Apps de servidor a servidor](https://developers.facebook.com/docs/development/create-an-app/server-to-server-apps)
 Server-to-Server apps are apps that do not have a user interface. These apps are generally pulling backend data, such as products for a catalog.
 
 If your app has no user interface because it exchanges data directly with our APIs, refer to this guide when configuring your app's [basic settings](https://developers.facebook.com/docs/development/create-an-app/app-dashboard/basic-settings), and when completing [App Review](https://developers.facebook.com/docs/app-review).
 
+AGREGAR IMAGEN
 
+..pero no lo encontré. Tal vez la documentación no esta actualizada.
+Asi que vamos a ir al final de la lista y elegiremos la opción `Otro`. Más adelante resolveremos la configuración.
+
+AGREGAR IMAGEN
+
+#### [Elegir tipo de aplicación](https://developers.facebook.com/docs/development/create-an-app/app-dashboard/app-types)
+- Negocio
+- Personal
 
 <br>
 

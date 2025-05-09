@@ -52,9 +52,9 @@ Se te permite tener un rol de desarrollador o administrador en un máximo de 15 
 
 ### 1. Crear una app
 
-#### Paso 1
+#### Iniciar sesión como desarrollador
 
-Completar info...
+En la pagina inicial, hacer click en el botón 'Crear app'.
 
 <br>
 
@@ -63,7 +63,7 @@ Completar info...
 <br>
 
 En el momento que se creo esta guia, aparece una ventana modal que explica una nueva forma de crear una app.
-Por el momento lo ignoramos.
+Por el momento la ignoramos.
 
 <br>
 
@@ -71,49 +71,66 @@ Por el momento lo ignoramos.
 
 <br>
 
-#### Paso 2
+#### Completamos los datos de nuestra app
 
-Completar info...
+En principio se nos pide el titulo de la app y una dirección de correo para que se puedan poner en contacto.
 
 <br>
-
+<----- **Corregir imagen; quitar el 'IG' del titulo** ----->
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-4.png"></div>
 
 <br>
 
 Completamos los datos de nuestra app. Esto se puede cambiar más adelante.
-Lo que si, mucho cuidado de no utilizar marcas registradas, como se puede ver en la siguiente imagen:
-
-<br>
-
-<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-5.png"></div>
-
-<br>
-
+Lo que si, mucho cuidado de no utilizar marcas registradas. 
 
 ### 2. Elegir el Caso de uso
 
 Durante el proceso de creación de la app, deberás seleccionar al menos un caso de uso. El caso de uso es la primera forma en que tu app interactuará con Meta y determina qué API, funciones, permisos y productos estarán disponibles en tu app. Si necesitas un caso de uso que no se incluye en la lista, selecciona el tipo de app y agrega los permisos, funciones y productos necesarios.
+
+<br>
+
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-7.png"></div>
+
+<br>
 
 En nuestro caso utilizaremos el caso [Apps de servidor a servidor](https://developers.facebook.com/docs/development/create-an-app/server-to-server-apps)
 Server-to-Server apps are apps that do not have a user interface. These apps are generally pulling backend data, such as products for a catalog.
 
 If your app has no user interface because it exchanges data directly with our APIs, refer to this guide when configuring your app's [basic settings](https://developers.facebook.com/docs/development/create-an-app/app-dashboard/basic-settings), and when completing [App Review](https://developers.facebook.com/docs/app-review).
 
-AGREGAR IMAGEN
+<br>
+
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-8.png"></div>
+
+<br>
 
 ..pero no lo encontré. Tal vez la documentación no esta actualizada.
+
+#### Elegir el caso de uso 'Otro'
+
 Asi que vamos a ir al final de la lista y elegiremos la opción `Otro`. Más adelante resolveremos la configuración.
 
-AGREGAR IMAGEN
+<br>
+
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-9.png"></div>
+
+<br>
 
 ### 3. [Elegir tipo de aplicación](https://developers.facebook.com/docs/development/create-an-app/app-dashboard/app-types)
-- Negocio
-- Personal
+
+Llegaremos a la siguiente sección. Como podemos ver en la siguiente imagen, nos dan 2 opciones:
+- Negocio (Business)
+- Consumidor (Client)
+
+<div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-10.png"></div>
+
+<br>
 
 Dependiendo del tipo de aplicación, los niveles de acceso y prestaciones que se van a ofrecer. 
 Una vez elegido un tipo, no se puede cambiar, por lo que sera necesario crear otra app con el tipo correcto.
 
+#### Elegir la opción Negocio
 En la documentación no aclaran las diferencias, asi que me toca experimentar.
 La tipologia `Negocio` pareciera tener más sentido en nuestro contexto.
 

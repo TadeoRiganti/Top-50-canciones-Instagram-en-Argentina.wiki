@@ -52,7 +52,7 @@ Se te permite tener un rol de desarrollador o administrador en un máximo de 15 
 
 ### 1. Crear una app
 
-<div align="center"><img width="720px" src="static/img/t50-wiki-crear_app-#1.webp"></div>
+<div align="center"><img width="720px" src="[static/img/](https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/main/static/img/t50-wiki-crear_app-#1.webp"></div>
 
 ### 2. Elegir el Caso de uso
 

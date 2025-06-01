@@ -169,6 +169,10 @@ En este proyecto nos interesa la [~API de Instagram~](https://developers.faceboo
 ~Nos dirigimos al producto y seleccionamos el boton `Configurar`~... 
 No queda claro en que producto se encuentra. Pero leyendo la documentación, pareciera que voy a necesitar tener vinculado una [pagina de facebook](https://developers.facebook.com/docs/graph-api/reference/page?locale=es_ES) (una fanpage', ¿sera acaso lo que aparece al principio como portfolio?)
 
+
+Entonces hay que crear una [fanpage](https://web.facebook.com/profile.php?id=61576765028856) y luego en Meta Business Suite hay que crear un portfolio comercial; crear un "negocio" con el mismo nombre que la pagina y luego reclamar la propiedad de la fanpage (es necesario confirmar la propiedad con el correo).
+
+Luego la APP de META habria que crearla vinculandola desde el inicio con ese portfolio comercial:
 <br>
 
 <div align="center"><img width="720px" src="https://github.com/TadeoRiganti/Top-50-canciones-Instagram-en-Argentina/blob/818921800261029b3762ff5e0e3d31be1eb5a4b5/static/img/t50-wiki-crear_app-15.png"></div>

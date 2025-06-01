@@ -167,7 +167,7 @@ Agregar info sobre que es un producto
 En este proyecto nos interesa la [~API de Instagram~](https://developers.facebook.com/products/instagram/apis/) [API de Live Video](https://developers.facebook.com/docs/video-api/getting-started). 
 
 ~Nos dirigimos al producto y seleccionamos el boton `Configurar`~... 
-No queda claro en que producto se encuentra. Pero leyendo la documentación, pareciera que voy a necesitar tener vinculado una pagina de facebook (una fanpage', ¿sera acaso lo que aparece al principio como portfolio?)
+No queda claro en que producto se encuentra. Pero leyendo la documentación, pareciera que voy a necesitar tener vinculado una [pagina de facebook](https://developers.facebook.com/docs/graph-api/reference/page?locale=es_ES) (una fanpage', ¿sera acaso lo que aparece al principio como portfolio?)
 
 <br>
 
